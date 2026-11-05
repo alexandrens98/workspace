@@ -1,0 +1,7 @@
+.git
+frontend/node_modules
+backend/storage
+backend/models
+**/__pycache__
+**/*.pyc
+**/.venv

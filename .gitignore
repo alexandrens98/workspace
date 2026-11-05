@@ -1,0 +1,13 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.env
+backend/storage/originals/
+backend/storage/previews/
+backend/storage/avatars/
+backend/storage/selfies/
+backend/models/*.onnx
+*.log
+.DS_Store
